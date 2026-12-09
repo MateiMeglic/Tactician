@@ -8,8 +8,6 @@ A Python tool for sailboat racing. You enter the wind and a few compass readings
 
 It assumes steady wind and no current, and uses only Python's built-in `math` module.
 
-## Running it
-
 ```
 python tactician_v1.py
 ```
