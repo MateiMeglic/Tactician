@@ -32,7 +32,7 @@ Gate:  right mark looking upwind (9 m farther upwind, worth 5 s)
 
 ## Inputs
 
-All angles are compass degrees. Wind direction is where the wind blows from.
+All angles are compass degrees.
 
 | Question | What to enter |
 |---|---|
